@@ -1,0 +1,114 @@
+*{
+    margin: 0; /*serve para tirar ou acrscentar margens ao documento fora*/
+    padding: 0; /*serve para acrescentar ou diminuir o espaço dentro*/
+}
+/*estilização do main*/
+main{
+    width: 70%; /*largura*/
+    height: 100vh;/*altura*/
+    margin: 0 15%;/*0 para topo e 0 para baixo e o 15 para a direita e 15 a esquerda*/
+    background-color: #ccc; /*esse é o fundo do main */
+} 
+/*estilização do header*/
+/*id : somente uma tag pode ser chamada 
+classe: varias tags podem ser chamadas*/
+
+header#cabecalho{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(82, 82, 82);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+nav{
+    width: 20%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+li{
+
+    list-style-type: none;/*tiramos as marcaçoes da lista nao ordenada*/
+}
+
+a{
+    color: #fff;/*cor de texto*/
+    font-size: 16px; /*tamanho da fonte*/
+    text-decoration: none;/*com o none tiramos a linha embaixo da fonte*/
+    font-family: Arial, Helvetica, sans-serif;/*tres fontes diferentes, se faltar tem outra*/
+}
+
+
+a:hover{/*hover deixa interativo*/
+    color: #069;/*cor de texto*/
+    font-size: 16px; /*tamanho da fonte*/
+    text-decoration: none;/*com o none tiramos a linha embaixo da fonte*/
+    font-family: Arial, Helvetica, sans-serif;/**/
+}
+
+/*areá de banner*/
+
+section#banner{
+    width: 100%;/*largura*/
+    height: 350px;/*altura*/
+    background-color: #666;
+    margin-top: 5px;/*diminui a margem ou aumenta para baixo ou para cima*/
+    display:flex;/*organizaçao da tela*/
+    flex-direction: row;
+    justify-content: space-between;/*espaçamento pra todo mundo*/
+}
+/*somente texto*/
+ div#dv1{
+    width: 47%;    border-radius: 20px 0 20px 0;
+    height: 350px;
+ }
+ #dv1 h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 20px;
+ }
+#dv1 p{
+    width: 80%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 15px;
+}
+div#dv2{
+    width: 47%;
+    height: 350px;
+    background-color: rgb(0, 55, 255);
+    background-image: url('../img/cebola.jpeg');/*busca a imagem, os dois pontos sao pra sair de uma pasta para outra*/
+    background-size:85%;/*modifica o tamanho da imagem do fundo*/
+    background-repeat: no-repeat;/*faz que a imagem nao se repita*/
+    display:flex;
+    flex-direction: column;
+    justify-content: center;/*linha na horizonltal*/
+    align-items:center;
+ }
+/*area de imagem*/
+img{
+    width: 50%;
+}
+#hot{
+    width:20%;
+}
+
+div.itens{
+    width:100px;
+    height:100px;
+    background-color:red;
+    border: 1px solid yellow;/*coloca bordas nos seus obejtos*/
+    border-radius: 20px 0 20px 0; /*colocas bordas arredondadas*/
+}
